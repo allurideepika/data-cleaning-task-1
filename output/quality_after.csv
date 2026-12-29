@@ -1,0 +1,13 @@
+column,data_type,missing_count,missing_percentage
+show_id,object,0,0.0
+type,object,0,0.0
+title,object,0,0.0
+director,object,0,0.0
+cast,object,0,0.0
+country,object,0,0.0
+date_added,object,10,0.11
+release_year,int64,0,0.0
+rating,object,0,0.0
+duration,object,3,0.03
+listed_in,object,0,0.0
+description,object,0,0.0

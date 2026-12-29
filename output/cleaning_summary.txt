@@ -1,0 +1,33 @@
+
+NETFLIX DATA CLEANING SUMMARY
+=============================
+
+BEFORE CLEANING
+Rows: 8807
+Columns: 12
+Missing values: 4307
+Duplicate rows: 0
+
+AFTER CLEANING
+Rows: 8807
+Columns: 12
+Missing values: 13
+Duplicate rows: 0
+
+CLEANING ACTIONS
+- Standardized column names.
+- Removed leading and trailing whitespace.
+- Converted blank text fields into missing values.
+- Removed exact duplicate records.
+- Replaced missing categorical values with Unknown.
+- Standardized date_added to YYYY-MM-DD.
+- Preserved missing dates and numeric values.
+
+OUTPUT
+netflix_titles_cleaned.csv
+quality_before.csv
+quality_after.csv
+
+VALIDATION
+Column names unique: True
+Duplicate rows remaining: 0
