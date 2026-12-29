@@ -13,7 +13,7 @@ The objective is to improve data consistency, handle missing values appropriatel
 - Git and GitHub
 
 ## Dataset
-The dataset contains Netflix movie and TV show information, including titles, directors, cast, country, release year, rating, duration, genres, and descriptions.
+The dataset contains Netflix movie and TV show information, including titles, directors, cast, country, release year, rating, duration, genres/categories, and descriptions.
 
 ## Data Cleaning Steps
 1. Inspected the original dataset.
